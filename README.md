@@ -1,6 +1,6 @@
 # Gusanito (Snake en terminal)
 
-Juego de gusanito sencillo, modular y ejecutable en la terminal con Go.
+Juego de gusanito sencillo, modular y ejecutable en la terminal con Go. Just for fun and practice Go hehe.
 
 ## Requisitos
 - Go 1.21+ (recomendado)
@@ -44,6 +44,3 @@ g, _ := game.New(game.Config{BoardWidth: 30, BoardHeight: 16, InitialLen: 4})
 - Usa golang.org/x/term para habilitar modo raw.
 - Renderiza con ANSI y limpia la pantalla por cuadro.
 - Probado en macOS y Linux.
-
-## Licencia
-MIT
